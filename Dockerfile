@@ -11,4 +11,4 @@ COPY . /var/www/html/
 
 RUN chown -R www-data:www-data /var/www/html
 
-CMD ["bash", "-c", "sed -i \"s/Listen 8080/Listen ${PORT:-8080}/\" /etc/apache2/ports.conf && sed -i \"s/:8080>/: ${PORT:-8080}>/\" /etc/apache2/sites-available/000-default.conf && apache2-foreground"]
+CMD ["bash", "-c", "sed -i \"s/Listen 8080/Listen ${PORT:-8080}/\" /etc/apache2/ports.conf && sed -i \"s/:8080>/:${PORT:-8080}>/\" /etc/apache2/sites-available/000-default.conf && apache2-foreground"]
