@@ -1,0 +1,34 @@
+CREATE DATABASE IF NOT EXISTS mis_lab_access
+  CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci;
+USE mis_lab_access;
+
+CREATE TABLE IF NOT EXISTS admins (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  full_name VARCHAR(120) NOT NULL,
+  email VARCHAR(150) NOT NULL UNIQUE,
+  password VARCHAR(255) NOT NULL,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS students (
+  id INT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  matric_no VARCHAR(50) NOT NULL UNIQUE,
+  full_name VARCHAR(150) NOT NULL,
+  department VARCHAR(120) NOT NULL DEFAULT 'Computer Science',
+  level VARCHAR(20) NOT NULL,
+  is_authorised TINYINT(1) NOT NULL DEFAULT 1,
+  created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);
+
+CREATE TABLE IF NOT EXISTS access_logs (
+  id BIGINT UNSIGNED AUTO_INCREMENT PRIMARY KEY,
+  student_id INT UNSIGNED NULL,
+  matric_no VARCHAR(50) NOT NULL,
+  action ENUM('ENTRY','EXIT','DENIED') NOT NULL,
+  details VARCHAR(255) NULL,
+  recorded_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
+  CONSTRAINT fk_access_student FOREIGN KEY (student_id)
+    REFERENCES students(id) ON DELETE SET NULL,
+  INDEX idx_access_matric (matric_no),
+  INDEX idx_access_recorded (recorded_at)
+);
