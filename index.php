@@ -11,7 +11,7 @@ session_start();
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="index.php"><span class="brand-mark">M</span><span>MIS LAB<span class="brand-sub">ACCESS CONTROL SYSTEM</span></span></a>
+    <a class="brand" href="index.php"><span class="brand-mark">C</span><span>Codeanik<span class="brand-sub">ACCESS CONTROL SYSTEM</span></span></a>
     <a class="admin-link" href="admin/login.php">Admin Login</a>
   </header>
   <main class="hero">
