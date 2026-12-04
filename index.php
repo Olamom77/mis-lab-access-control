@@ -11,7 +11,7 @@ session_start();
 </head>
 <body>
   <header class="topbar">
-    <a class="brand" href="index.php"><span class="brand-mark"><img src="https://cdn.dribbble.com/userupload/31367731/file/original-d451d80c70c2e50bf187264e0822f523.png" alt="Codeanik logo"></span><span>Codeanik<span class="brand-sub">ACCESS CONTROL SYSTEM</span></span></a>
+    <a class="brand" href="index.php"><span class="brand-mark"><img src="https://cdn.dribbble.com/userupload/31367731/file/original-d451d80c70c2e50bf187264e0822f523.png" alt="Codeanik logo"></span></a>
     <a class="admin-link" href="admin/login.php">Admin Login</a>
   </header>
   <main class="hero">
