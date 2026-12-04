@@ -41,7 +41,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
   <title>Student Access Verification</title><link rel="stylesheet" href="../assets/css/style.css">
 </head>
 <body>
-<header class="topbar"><a class="brand" href="../index.php"><span class="brand-mark"><img src="https://cdn.dribbble.com/userupload/31367731/file/original-d451d80c70c2e50bf187264e0822f523.png" alt="Codeanik logo"></span><span>Codeanik<span class="brand-sub">ACCESS CONTROL SYSTEM</span></span></a><a class="admin-link" href="../admin/login.php">Admin Login</a></header>
+<header class="topbar"><a class="brand" href="../index.php"><span class="brand-mark"><img src="https://cdn.dribbble.com/userupload/31367731/file/original-d451d80c70c2e50bf187264e0822f523.png" alt="Codeanik logo"></span></a><a class="admin-link" href="../admin/login.php">Admin Login</a></header>
 <main class="page-wrap"><section class="form-card">
 <span class="eyebrow">STUDENT PORTAL</span><h1>Verify your access</h1>
 <p>Enter your registered matriculation number to verify your permission to use the MIS Laboratory.</p>
