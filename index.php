@@ -11,6 +11,8 @@ session_start();
 </head>
 <body>
   <header class="topbar">
+    <a class="brand" href="index.php">Codeanik</a>
+
     
     <a class="admin-link" href="admin/login.php">Admin Login</a>
   </header>
